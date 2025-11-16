@@ -6,7 +6,7 @@ from player import Player
 def main():
     VERSION = pygame.version.ver
     pygame.init()
-    screen = pygame.display.set_mode((SCREEN_WIDTH, SCREEN_HEIGHT))
+    screen = pygame.display.set_mode((SCREEN_WIDTH, SCREEN_HEIGHT), pygame.FULLSCREEN)
     clock = pygame.time.Clock()
     dt = 0
     drawable = pygame.sprite.Group()
