@@ -3,7 +3,7 @@ from constants import LINE_WIDTH
 import pygame
 
 class Shot(CircleShape):
-    def __init__(self):
+    def __init__(self, x, y, radius):
         super().__init__(x, y, radius) #pyright: ignore
         self.color = 'white'
         self.velocity = 0

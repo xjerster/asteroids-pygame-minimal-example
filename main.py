@@ -19,7 +19,7 @@ def main():
     Player.containers = (drawable, updatable) #pyright: ignore
     Asteroid.containers = (asteroids, drawable, updatable) #pyright: ignore
     AsteroidField.containers = (updatable) #pyright: ignore
-    Shot.containers = (updatable, drawable)
+    Shot.containers = (shots, updatable, drawable) #pyright: ignore
     field = AsteroidField()
     player = Player(640, 360)
     while True:
